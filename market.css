@@ -136,7 +136,7 @@ align-items: center;
 }
 @media (min-width: 250px) and (max-width: 600px) {
     .about{
-        background-image: url("/Users/user/Downloads/WhatsApp Image 2026-11-29 at 00.05.34.jpeg") ;
+        background-image: url("./WhatsApp%20Image%202026-11-29%20at%2000.05.34.jpeg");
     }
     .about div{
         /* margin: 20px auto; */
