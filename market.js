@@ -113,3 +113,10 @@ function end(){
     small.textContent = ` @ ${date} - All Rights Reserved`;
 }
 end()
+cards.forEach((cd) => {
+let buy = document.createElement("button")
+let tb = document.createTextNode("Add to cart")
+buy.appendChild(tb)
+cd.appendChild(buy)
+buy.classList.add("buy")
+})
