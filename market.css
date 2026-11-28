@@ -86,7 +86,6 @@ html{
     height: 100vh;
 /* background-image: url("https://images.openai.com/static-rsc-4/ywixbNCblxpXLEV4civX9zrt12JDi6vynxwxYre59GxnFonwiUBG_6b2hfyY0Bv43qPSDD9ybkABp4QDhI9pTIhakpARvN9DkAypU-Q6zGGwMz3V2WOZ6FNydgIe6lbSDM4V75kq5rk65Q29bf6pE4gFhTJsrVotQUoGa5JG6qFMd2Goa4VDzSlDa-6zAKQv?purpose=fullsize"); */
 background-image: url("./WhatsApp%20Image%202026-11-29%20at%2000.05.34.jpeg");
-
 background-repeat: no-repeat;
 background-size: cover;
 position: relative;
@@ -134,6 +133,8 @@ align-items: center;
     background-color: var(--main-color);
     color: black;
 }
+
+
 @media (min-width: 250px) and (max-width: 600px) {
     .about{
         background-image: url("./WhatsApp%20Image%202026-11-29%20at%2000.05.34.jpeg");
@@ -478,6 +479,15 @@ height: 260px;
 .footer div ul{
     color: rgba(0, 0, 0, 0.313);
     list-style: none;
+}
+@media (min-width: 360px) and (max-width: 620px) {
+.product .side div ul li{
+        margin-left: 5px;
+        padding: 20px;
+        letter-spacing: 0px;
+    font-size: 15px;
+    width: fit-content;
+    }
 }
 @media (max-width: 650px) {
     .footer{
