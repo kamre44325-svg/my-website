@@ -134,7 +134,18 @@ align-items: center;
     color: black;
 }
 
-
+@media (min-width:600px) and (max-width:900px) {
+    .about div{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+    }
+}
 @media (min-width: 250px) and (max-width: 600px) {
     .about{
         background-image: url("./WhatsApp%20Image%202026-11-29%20at%2000.05.34.jpeg");
@@ -256,6 +267,10 @@ align-items: center;
     border-radius: 15px ;
 }
 @media (min-width:320px) and (max-width:1400px) {
+    .product{
+    height: 100%;
+    }
+    
     .sactive{
         overflow-y: scroll;
     }
