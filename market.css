@@ -85,11 +85,11 @@ html{
     outline: none;
 }
 .header .search form button{
-boder:none;
-    outline:none;
-    width:fit-contact;
-    background-color:transparent;
-    color:#0866F5;
+background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+        color: #0866F5;
 }
 
 /* end header */
