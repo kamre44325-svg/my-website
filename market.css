@@ -9,6 +9,9 @@
     --main-color:#FFFFFF;  
     /* --main-color: #0F969C; */
 }
+body::selection{
+    background-color: transparent;
+}
 html{
     scroll-behavior: smooth;
 }
