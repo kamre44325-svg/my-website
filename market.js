@@ -121,3 +121,28 @@ buy.appendChild(tb)
 cd.appendChild(buy)
 buy.classList.add("buy")
 })
+let send = document.getElementById("bbs")
+send.addEventListener("click", (e) => {
+e.preventDefault()
+}
+)
+let search = document.getElementById("search")
+send.addEventListener("click", function(){
+    let ons = document.querySelectorAll(".card h3")
+    ons.forEach((o) => {
+    if(search.value === o.textContent){
+        let reach = o.parentElement;
+        screens.forEach((screen) => {
+    screen.classList.remove("sactive")
+    })
+        reach.parentNode.parentElement.classList.add("sactive")
+        reach.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        })
+        reach.click()
+        console.log("true")
+        search.value = "";
+    }
+    })
+})
