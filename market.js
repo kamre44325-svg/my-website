@@ -130,7 +130,7 @@ let search = document.getElementById("search")
 send.addEventListener("click", function(){
     let ons = document.querySelectorAll(".card h3")
     ons.forEach((o) => {
-    if(search.value === o.textContent){
+    if(search.value.toLowerCase() === o.textContent.toLowerCase()){
         let reach = o.parentElement;
         screens.forEach((screen) => {
     screen.classList.remove("sactive")
