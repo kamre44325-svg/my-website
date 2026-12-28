@@ -9,11 +9,11 @@
     --main-color:#FFFFFF;  
     /* --main-color: #0F969C; */
 }
-body::selection{
-    background-color: transparent;
-}
 html{
     scroll-behavior: smooth;
+}
+body::selection{
+    background-color: transparent;
 }
 .body{
     position: relative;
@@ -77,6 +77,13 @@ html{
     margin-bottom: 5px;
     background-color: #FFFFFF;
 }
+.header .search form button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: #0866F5;
+}
 .header .search input{
     padding: 10px;
     margin-right: 5px;
@@ -84,14 +91,6 @@ html{
     border: 2px solid #0866F5;
     outline: none;
 }
-.header .search form button{
-background-color: transparent;
-    border: none;
-    outline: none;
-    cursor: pointer;
-        color: #0866F5;
-}
-
 /* end header */
 .about{
     height: 100vh;
@@ -145,18 +144,7 @@ align-items: center;
     color: black;
 }
 
-@media (min-width:600px) and (max-width:900px) {
-    .about div{
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        position: absolute;
-        left: 50%;
-        top: 50%;
-        transform: translate(-50%,-50%);
-    }
-}
+
 @media (min-width: 250px) and (max-width: 600px) {
     .about{
         background-image: url("./WhatsApp%20Image%202026-11-29%20at%2000.05.34.jpeg");
@@ -269,6 +257,7 @@ align-items: center;
 }
 .screen{
     display: none;
+    transition: 0.5s;
 }
 .sactive{
     transition: 0.5s;
@@ -288,17 +277,21 @@ align-items: center;
         opacity: 1;
     }
 }
-@media (min-width:320px) and (max-width:1400px) {
-    .product{
-    height: 100%;
+@media (min-width:600px) and (max-width:900px) {
+    .about div{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
     }
 }
 @media (min-width:620px) and (max-width:1400px) {
-    .product{
-    height: 100%;
-    }
     .sactive{
-        overflow:scroll;
+        overflow-y: scroll;
     }
 }
 @media  (max-width:720px) {
@@ -317,7 +310,6 @@ align-items: center;
     }
     .product .screen{
         grid-area: sectio;
-        height: 500px;
     }
     .product .side{
         grid-area: sid;
@@ -340,7 +332,6 @@ align-items: center;
         transform: translateY(-10px);
     }
 }
-    
 .sactive h2{
     padding: 20px;
     color: #0866F5;
@@ -357,12 +348,41 @@ justify-content: space-evenly;
 align-content:space-evenly;
 position: relative;
 }
+.sactive .cards .card{
+    width: 300px;
+    padding: 10px;
+    /* background-color: var(--main-color); */
+    /* background-image:  linear-gradient( rgb(225 230 235), rgb(191, 219, 246)) ; */
+    /* background-image:  linear-gradient( 145deg, rgb(225 230 235), #FFFFFF) ; */
+    background-color: #FFFFFF;
+    height: 300px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.5s;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(-5px);
+    animation-name: cards;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+@keyframes cards {
+    to{
+        opacity: 1;
+        transform: translateY(5px);
+    }
+}
 
 
 
 .sactive .cards .card:hover{
     /* transform: translateY(-5px); */
-    transform: translateY(-8px);
+    transform: translateY(-13px);
     box-shadow: 0px 3px 13px 4px rgb(112, 111, 111);
 }
 
@@ -433,6 +453,11 @@ height: 260px;
     }
     .product{
         height: auto;
+    }
+    .sactive .cards{
+        overflow-y: hidden;
+        height: fit-content;
+    }
     .Al{
         display: none;
     }
@@ -566,34 +591,4 @@ height: 260px;
     align-items: center;
     justify-content: center;
 }
-}
-
-    .sactive .cards .card{
-    width: 300px;
-    padding: 10px;
-    /* background-color: var(--main-color); */
-    /* background-image:  linear-gradient( rgb(225 230 235), rgb(191, 219, 246)) ; */
-    /* background-image:  linear-gradient( 145deg, rgb(225 230 235), #FFFFFF) ; */
-    background-color: #FFFFFF;
-    height: 300px;
-    margin: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    cursor: pointer;
-    transition: 0.5s;
-    border-radius: 10px;
-    opacity: 0;
-    transform: translateY(-5px);
-    animation-name: cards;
-    animation-duration: 1s;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-    animation-delay: 0.5s;
-}
-@keyframes cards {
-    to{
-        opacity: 1;
-        transform: translateY(5px);
-    }
 }
