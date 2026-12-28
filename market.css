@@ -358,7 +358,7 @@ position: relative;
     /* background-color: var(--main-color); */
     /* background-image:  linear-gradient( rgb(225 230 235), rgb(191, 219, 246)) ; */
     /* background-image:  linear-gradient( 145deg, rgb(225 230 235), #FFFFFF) ; */
-     background-color: #FFFFFF;
+    background-color: #FFFFFF;
     height: 300px;
     margin: 10px;
     display: flex;
