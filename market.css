@@ -297,6 +297,10 @@ align-items: center;
     .product{
     height: 100%;
     }
+    .sactive{
+        overflow:scroll;
+    }
+}
 @media  (max-width:720px) {
     .product .side{
         width: fit-content;
